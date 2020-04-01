@@ -9,11 +9,11 @@ This is a six screens how the game works. It's basically a game where you input 
 
 ![](https://github.com/Gregsdev/GuessingNumberGame-ReactNative/blob/master/3.png)
 
-https://github.com/Gregsdev/GuessingNumberGame-ReactNative/blob/master/4.png
+![] https://github.com/Gregsdev/GuessingNumberGame-ReactNative/blob/master/4.png
 
-https://github.com/Gregsdev/GuessingNumberGame-ReactNative/blob/master/5.png
+![] https://github.com/Gregsdev/GuessingNumberGame-ReactNative/blob/master/5.png
 
-https://github.com/Gregsdev/GuessingNumberGame-ReactNative/blob/master/6.png
+![] https://github.com/Gregsdev/GuessingNumberGame-ReactNative/blob/master/6.png
 
 
 
